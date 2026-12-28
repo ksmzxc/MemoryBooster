@@ -2,7 +2,7 @@
 
 轻量的 Windows 内存监控与工作集整理工具，支持桌面悬浮球、进程白名单、全局快捷键和三种操作模式。
 
-**[下载 Windows 便携版 EXE](https://github.com/ksmzxcksmzxc/MemoryBooster/raw/refs/heads/main/bin/MemoryBooster.exe)** · [浅色界面](docs/modes-light.png)
+**[下载 Windows 便携版 EXE](https://raw.githubusercontent.com/ksmzxc/MemoryBooster/main/bin/MemoryBooster.exe)** · [浅色界面](docs/modes-light.png)
 
 ![智能、游戏和手动模式预览（模拟数据）](docs/modes-dark.png)
 
